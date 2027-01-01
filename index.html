@@ -3531,7 +3531,7 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&!B.hidden&&!document.querySe
 addEventListener('hashchange',()=>setTimeout(mot,350));$('lu9').addEventListener('click',()=>{if(!B.hidden){vu[ou()||'liste']=1;gar();ferme()}});
 window.motpage8=()=>{const x=PV8.find(y=>y[0]===ou());return x?`**${x[1]}** : ${x[2].replace(/\*\*/g,'')}`:null};setTimeout(mot,900)}
 // ---- soutenir le site : rien ne s'affiche tant que PAYPAL est vide
-{const PAYPAL='https://www.paypal.biz/killiand13',ok=/^https:\/\/(?:www\.)?(?:paypal\.me|paypal\.com|paypal\.biz)\/[\w./?=&%-]+$/i.test(PAYPAL);
+{const PAYPAL='https://www.paypal.com/biz/profile/killiand13',ok=/^https:\/\/(?:www\.)?(?:paypal\.me|paypal\.com|paypal\.biz)\/[\w./?=&%-]+$/i.test(PAYPAL);
 if(ok){window.soutien5=true;const ac=window.accueil,pose=()=>{const h=$('hm');h.querySelector('.so5')?.remove();const s=document.createElement('section');s.className='so5';s.setAttribute('aria-labelledby','so5t');
 s.innerHTML=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C5 15.500 2 12 2 8a5 5 0 0 1 10-1.500A5 5 0 0 1 22 8c0 4-3 7.500-10 13z" fill="currentColor"/></svg><div><h2 id="so5t">Soutenir le site</h2><p>Le site est gratuit et le restera. Si tu veux, tu peux envoyer le montant de ton choix pour aider à créer de nouveaux outils. Un don ne débloque rien : tout est déjà ouvert à tous.</p></div><a href="${PAYPAL}" target="_blank" rel="noopener noreferrer">Soutenir avec PayPal</a>`;h.append(s)};
 window.accueil=()=>{ac();pose()};if(!$('hm').hidden)pose()}}
